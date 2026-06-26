@@ -40,7 +40,7 @@ It's not just an assistant — it's an extension of your digital life.
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/FatihMakes/Mark-XXXIX-OR.git JARVIS
+git clone https://github.com/astorath01/J.A.R.V.I.S-A.I.-Assistant.git
 cd JARVIS
 pip install -r requirements.txt
 playwright install
