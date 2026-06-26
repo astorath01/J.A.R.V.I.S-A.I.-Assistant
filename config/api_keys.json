@@ -1,6 +1,6 @@
 {
-    "gemini_api_key": "AQ.Ab8RN6LY0WTXGNAf9Uw3wQcnTuOcDFzspH-6LjSJTkwCOh3oQg",
-    "openrouter_api_key": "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",
+    "gemini_api_key": "YOUR_GCP_API_KEY",
+    "openrouter_api_key": "YOUR_OPENROUTER_API_KEY",
     "os_system": "windows",
     "camera_index": 0
 }
