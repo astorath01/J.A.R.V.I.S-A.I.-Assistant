@@ -1,5 +1,5 @@
-# 🤖 MARK XXXIX-OR (39)
-### The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
+# 🤖 J.A.R.V.I.S
+### The Ultimate Cross-Platform Personal AI Assistant
 
 > 📺 **[Watch the full setup video on YouTube](https://youtu.be/ldvDNzwnM8k)**
 
@@ -9,7 +9,7 @@ A real-time voice AI that can hear, see, understand, and control your computer �
 
 ## ✨ Overview
 
-MARK XXXIX-OR represents the pinnacle of the Jarvis series, evolving into a more flexible and robust system. It bridges the gap between the operating system and human intent. Through natural dialogue, Mark 39 analyzes your screen, processes uploaded documents, and executes complex workflows with a brand-new, adaptive interface.
+J.A.R.V.I.S represents a flexible and robust personal AI assistant system. It bridges the gap between the operating system and human intent. Through natural dialogue, J.A.R.V.I.S analyzes your screen, processes uploaded documents, and executes complex workflows with an adaptive interface.
 
 It's not just an assistant — it's an extension of your digital life.
 
@@ -29,7 +29,7 @@ It's not just an assistant — it's an extension of your digital life.
 
 ---
 
-## 🆕 What's New in XXXIX-OR
+## 🆕 What's New in J.A.R.V.I.S
 
 - 📂 **Advanced File Handling** — New support for direct file uploads. Drop PDFs, source code, or images into the assistant to have them analyzed, summarized, or edited instantly.
 - 🎨 **Adaptive & Flexible UI** — A complete overhaul of the interface. The new UI is fully resizable and responsive, featuring transparency controls and customizable layouts to fit your workspace perfectly.
@@ -42,8 +42,8 @@ It's not just an assistant — it's an extension of your digital life.
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/FatihMakes/Mark-XXXIX-OR.git
-cd Mark-XXXIX-OR
+git clone https://github.com/FatihMakes/Mark-XXXIX-OR.git JARVIS
+cd JARVIS
 pip install -r requirements.txt
 playwright install
 python main.py
@@ -64,19 +64,9 @@ python main.py
 
 ---
 
-## ⚠️ License
+## 🛠️ Troubleshooting
 
-Personal and non-commercial use only.
-Licensed under **[Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)**.
-
----
-
-## 👤 Connect with the Creator
-
-Engineered by a developer building a real-world JARVIS-style assistant.
-⭐ **Star the repository to support the journey to Mark 100.**
-
-| Platform | Link |
-|---|---|
-| YouTube | [@FatihMakes](https://www.youtube.com/@FatihMakes) |
-| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) |
+### Speaking State Hang / Mic Ignoring Input
+- **Issue**: After 2-3 commands, the assistant gets stuck in the **SPEAKING** state (orange indicator), and the microphone stops responding to new voice commands.
+- **Cause**: The audio playback stream was finished but did not signal completion back to the assistant's state machine, leaving the microphone input permanently disabled.
+- **Solution**: The state machine has been upgraded to queue a sentinel (`None`) in the audio input queue at the end of each turn, ensuring that the assistant transitions back to the **LISTENING** state immediately when all audio has finished playing.
